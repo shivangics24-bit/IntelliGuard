@@ -1,0 +1,31 @@
+﻿# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+
+# Environment and secrets
+.env
+.env.*
+
+# Generated backend data
+backend/data/
+backend/sample_media/
+
+# Model training and evaluation outputs
+models/__pycache__/
+models/dataset_review/
+models/kaggle_nonviolence_test/
+models/misclassified_frames/
+models/misclassified_resnet_finetuned/
+models/nonviolence_sample_review/
+models/validation_review/
+models/*.csv
+models/*.txt
+models/*.pth
+
+# Logs
+*.log
